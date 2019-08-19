@@ -1,12 +1,14 @@
 game overview 
+Space invaders type of game
 
 how it plays 
+destroying all the other ships and dodging there bullets
 
 controls 
-
+W,A,S,D 
 win/ loss
-
-
+Loss losing all 3 lives 
+win beating all rounds
 
 Planning
 
